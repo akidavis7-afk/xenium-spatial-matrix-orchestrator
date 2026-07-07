@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the original study and this software if reused."
+title: "Xenium BGLP QC Companion"
+type: software
+version: 0.1.0
+date-released: 2026-07-07
+authors:
+  - family-names: "Garcia"
+    given-names: "Jennifer"
+references:
+  - type: article
+    title: "Characterization of Bergmann Glia-like Progenitors in the Postnatal Mouse Cerebellum by in vivo Electroporation and Spatial Transcriptomics"
+    doi: "10.1101/2025.05.20.655231"

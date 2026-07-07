@@ -1,0 +1,24 @@
+# Starting configuration based on the published methods. Adjust only after
+# checking the exact Xenium export, sample metadata, and biological design.
+qc:
+  min_counts: 300
+  min_features: 300
+
+marker_modules:
+  astroglial: [Sox9, Gfap, Slc1a3, Aldh1l1]
+  proliferation: [Pcna, Mki67, Top2a]
+  stemness: [Nes, Sox4, Sox11, Foxm1]
+  bg_like: [Gdf10, Gria1, Tnc, Sept4, Nfia]
+
+scoring:
+  scale_factor: 10000
+  candidate_modules: [astroglial, proliferation]
+  candidate_percentile: 60
+
+comparison:
+  stage_a: P0
+  stage_b: P6
+  candidate_only: true
+
+spatial:
+  neighbors: 12
